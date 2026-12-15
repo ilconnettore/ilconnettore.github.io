@@ -1,0 +1,4 @@
+{% assign p = include.post %}{% assign cat = site.data.categorie[p.categoria] %}
+<div class="img" style="--c:{{ cat.colore | default: '#7c3aed' }}">
+  {% if p.image %}<img src="{{ p.image | relative_url }}" alt="{{ p.alt | default: '' | escape }}" loading="lazy">{% else %}<span class="img-mark" aria-hidden="true"></span>{% endif %}
+</div>

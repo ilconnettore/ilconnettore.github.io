@@ -1,0 +1,68 @@
+# =====================================================
+#  IL CONNETTORE — impostazioni del sito
+#  Le righe che iniziano con # sono commenti.
+# =====================================================
+
+title: Il Connettore
+tagline: "Attualità, curiosità, pensiero e sport. Uniamo i puntini."
+description: "Il Connettore: attualità, curiosità, filosofia e sport. Le cose belle e profonde di ogni giorno, e i fili che le legano."
+url: "https://ilconnettore.com"
+baseurl: ""
+lang: it-IT
+locale: it_IT
+timezone: Europe/Rome
+
+# Indirizzo degli articoli: ilconnettore.com/articoli/titolo-articolo/
+permalink: /articoli/:title/
+
+# Firma usata quando un articolo non indica l'autore
+autore_default: Teseo
+
+# Email pubblica di contatto (es. redazione@ilconnettore.com). Vuota = non mostrata.
+email: ""
+
+# Nome e cognome del titolare del sito (serve per la pagina Privacy)
+titolare: ""
+
+# --- Pubblicità (Google AdSense) ---
+# Lasciare vuoto finché AdSense non approva il sito.
+adsense_client: ""          # es. ca-pub-1234567890123456
+adsense_slot_home: ""       # id dello spazio in homepage
+adsense_slot_articolo: ""   # id dello spazio negli articoli
+
+# --- Newsletter ---
+# Indirizzo del modulo d'iscrizione (es. da Buttondown o Brevo). Vuoto = box nascosto.
+newsletter_action: ""
+
+# --- Social (facoltativi, link completi) ---
+instagram: ""
+facebook: ""
+
+# =====================================================
+#  Impostazioni tecniche (non serve toccarle)
+# =====================================================
+markdown: kramdown
+future: true   # pubblica anche articoli con data/ora di oggi non ancora passata
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - COME-FUNZIONA.md
+  - README.md

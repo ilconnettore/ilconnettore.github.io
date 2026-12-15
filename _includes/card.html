@@ -1,0 +1,11 @@
+{% assign p = include.post %}
+<article class="card{% if include.first %} is-hero{% endif %}" data-cat="{{ p.categoria }}">
+  <a href="{{ p.url | relative_url }}">
+    {% include cover.html post=p %}
+    <div class="card-body">
+      {% include tag.html cat=p.categoria %}
+      <h3>{{ p.title }}</h3>
+      <div class="meta">{% include meta.html post=p %}</div>
+    </div>
+  </a>
+</article>

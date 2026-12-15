@@ -1,0 +1,11 @@
+{% assign p = include.post %}
+<article class="hero" id="hero">
+  <a href="{{ p.url | relative_url }}" class="hero-img">{% include cover.html post=p %}</a>
+  <div>
+    {% include tag.html cat=p.categoria %}
+    <h2><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+    {% if p.sommario %}<p>{{ p.sommario }}</p>{% endif %}
+    <div class="meta">di {{ p.autore | default: site.autore_default }} · {% include meta.html post=p %}</div>
+    <a class="read" href="{{ p.url | relative_url }}">Leggi l'articolo →</a>
+  </div>
+</article>

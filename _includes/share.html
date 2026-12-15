@@ -1,0 +1,9 @@
+{% capture link %}{{ page.url | absolute_url }}{% endcapture %}{% capture testo %}{{ page.title }} — {{ link }}{% endcapture %}
+<div class="share">
+  <span>Condividi:</span>
+  <a href="https://wa.me/?text={{ testo | url_encode }}" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://t.me/share/url?url={{ link | url_encode }}&text={{ page.title | url_encode }}" target="_blank" rel="noopener">Telegram</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ link | url_encode }}" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://x.com/intent/post?url={{ link | url_encode }}&text={{ page.title | url_encode }}" target="_blank" rel="noopener">X</a>
+  <button type="button" class="copy-link" data-link="{{ link }}">Copia link</button>
+</div>

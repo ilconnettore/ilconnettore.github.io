@@ -1,0 +1,13 @@
+{% if site.newsletter_action and site.newsletter_action != "" %}
+<section class="news">
+  <div>
+    <h2>Una connessione a settimana</h2>
+    <p>Ogni domenica, nella tua email, gli articoli della settimana. Gratis, e ti cancelli quando vuoi.</p>
+  </div>
+  <form action="{{ site.newsletter_action }}" method="post" target="_blank">
+    <label class="sr-only" for="nl-email">La tua email</label>
+    <input id="nl-email" type="email" name="email" placeholder="La tua email" required>
+    <button type="submit">Iscriviti</button>
+  </form>
+</section>
+{% endif %}

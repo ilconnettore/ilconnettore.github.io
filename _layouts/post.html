@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-head">
+    {% include tag.html cat=page.categoria %}
+    <h1>{{ page.title }}</h1>
+    {% if page.sommario %}<p class="lead">{{ page.sommario }}</p>{% endif %}
+    <div class="meta">di <strong>{{ page.autore | default: site.autore_default }}</strong> · {% include meta.html post=page %}</div>
+  </header>
+
+  {% if page.image %}
+  <figure class="post-cover">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.alt | default: '' | escape }}">
+    {% if page.didascalia %}<figcaption>{{ page.didascalia }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  {% include share.html %}
+</article>
+
+{% include ad.html slot=site.adsense_slot_articolo %}
+
+{% assign stessi = site.posts | where: "categoria", page.categoria | where_exp: "p", "p.url != page.url" %}
+{% if stessi.size == 0 %}{% assign stessi = site.posts | where_exp: "p", "p.url != page.url" %}{% endif %}
+{% if stessi.size > 0 %}
+<div class="label">Continua a leggere</div>
+<section class="feed">
+  {% for p in stessi limit: 3 %}{% include card.html post=p %}{% endfor %}
+</section>
+{% endif %}
+
+{% include newsletter.html %}

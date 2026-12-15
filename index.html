@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% assign hero = site.posts.first %}
+{% if hero %}
+<div class="label" data-hero-part>L'ultimo articolo</div>
+<div data-hero-part>{% include hero.html post=hero %}</div>
+
+<div data-hero-part>{% include ad.html slot=site.adsense_slot_home %}</div>
+
+<div class="label" id="feed-label">Articoli precedenti</div>
+<section class="feed" id="feed">
+  {% for post in site.posts %}{% include card.html post=post first=forloop.first %}{% endfor %}
+</section>
+<p class="empty" id="feed-empty" hidden>Per ora non ci sono altri articoli in questa sezione.</p>
+<button class="more" id="feed-more" type="button" hidden>Carica altri articoli</button>
+{% else %}
+<p class="empty">Il primo articolo arriva presto. Torna a trovarci!</p>
+{% endif %}
+
+{% include newsletter.html %}

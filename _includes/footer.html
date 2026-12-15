@@ -1,0 +1,18 @@
+<div class="rainbow"></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <span class="footer-name">{{ site.title }}</span> · Uniamo i puntini
+      <div class="footer-copy">© {{ site.time | date: "%Y" }} {{ site.title }}</div>
+    </div>
+    <nav aria-label="Pagine">
+      <a href="{{ '/chi-siamo/' | relative_url }}">Chi siamo</a>
+      <a href="{{ '/contatti/' | relative_url }}">Contatti</a>
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/cookie/' | relative_url }}">Cookie</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      {% if site.instagram and site.instagram != "" %}<a href="{{ site.instagram }}" rel="noopener">Instagram</a>{% endif %}
+      {% if site.facebook and site.facebook != "" %}<a href="{{ site.facebook }}" rel="noopener">Facebook</a>{% endif %}
+    </nav>
+  </div>
+</footer>

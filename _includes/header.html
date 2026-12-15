@@ -1,0 +1,17 @@
+{% assign is_home = false %}{% if page.url == "/" %}{% assign is_home = true %}{% endif %}
+<header class="mast wrap{% unless is_home %} mast--small{% endunless %}">
+  <a href="{{ '/' | relative_url }}" class="logo" aria-label="{{ site.title }} — homepage">
+    {% include logo.html %}
+    {% if is_home %}<h1>{{ site.title }}</h1>{% else %}<span class="logo-name">{{ site.title }}</span>{% endif %}
+  </a>
+  {% if is_home %}<p class="tagline">{{ site.tagline }}</p>{% endif %}
+</header>
+
+<nav class="filters" aria-label="Categorie">
+  <div class="wrap">
+    <a class="chip" data-filter="tutti" href="{{ '/' | relative_url }}" style="--c:#1c1b19"><span>Tutti</span></a>
+    {% for c in site.data.categorie %}
+    <a class="chip" data-filter="{{ c[0] }}" href="{{ '/' | relative_url }}#{{ c[0] }}" style="--c:{{ c[1].colore }}"><span>{{ c[1].nome }}</span></a>
+    {% endfor %}
+  </div>
+</nav>

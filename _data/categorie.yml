@@ -1,0 +1,19 @@
+# Le categorie del giornale.
+# La chiave a sinistra (es. attualita) è quella usata negli articoli: non cambiarla
+# dopo aver pubblicato. Nome e colore si possono cambiare liberamente.
+
+attualita:
+  nome: Attualità
+  colore: "#ea580c"
+
+curiosita:
+  nome: Curiosità
+  colore: "#0d9488"
+
+filosofia:
+  nome: Filosofia
+  colore: "#7c3aed"
+
+sport-ando:
+  nome: Sport-ando
+  colore: "#2563eb"
