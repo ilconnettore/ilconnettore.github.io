@@ -1,0 +1,89 @@
+# Configurazione del pannello di scrittura (Pages CMS — app.pagescms.org)
+
+settings:
+  content:
+    merge: true
+
+media:
+  - name: immagini
+    label: Immagini
+    input: assets/img/articoli
+    output: /assets/img/articoli
+    categories: [image]
+    rename: safe
+    maxsize: 5MB
+
+content:
+  - name: articoli
+    label: Articoli
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    create:
+      label: Nuovo articolo
+    view:
+      fields: [title, categoria, date]
+      primary: title
+      sort: [date, title]
+      search: [title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+      - name: categoria
+        label: Categoria
+        type: select
+        required: true
+        options:
+          values:
+            - { value: attualita, label: Attualità }
+            - { value: curiosita, label: Curiosità }
+            - { value: filosofia, label: Filosofia }
+            - { value: sport-ando, label: Sport-ando }
+      - name: date
+        label: Data di pubblicazione
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd HH:mm"
+      - name: sommario
+        label: Sommario
+        description: "Una o due frasi che invogliano a leggere. Appare in prima pagina e sotto il titolo."
+        type: text
+        options:
+          maxlength: 280
+      - name: image
+        label: Foto di copertina
+        description: "Facoltativa. Senza foto appare uno sfondo colorato della categoria."
+        type: image
+      - name: alt
+        label: Descrizione della foto
+        description: "Breve descrizione di cosa mostra la foto (utile per Google e per chi non vede)."
+        type: string
+      - name: didascalia
+        label: Didascalia / credito foto
+        type: string
+      - name: autore
+        label: Autore
+        type: string
+        default: Teseo
+      - name: body
+        label: Testo dell'articolo
+        type: rich-text
+
+  - name: chi-siamo
+    label: Pagina "Chi siamo"
+    type: file
+    path: chi-siamo.md
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+      - name: body
+        label: Testo
+        type: rich-text
