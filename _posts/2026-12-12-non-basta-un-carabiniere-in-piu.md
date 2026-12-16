@@ -35,6 +35,6 @@ No. Un ragazzo di sedici anni che muore così è una sconfitta per tutti, sempre
 
 Ridurre tutto a un problema di ordine pubblico, o alla colpa della vittima, è il modo più comodo per non guardare davvero. Perché guardare davvero significa chiedersi dove siamo noi adulti: genitori, insegnanti, allenatori, vicini di casa. Significa accorgersi dei ragazzi prima che diventino un titolo di cronaca.
 
-Non ho risposte facili, e diffido di chi le ha. Ma credo che la prima cosa da fare sia non semplificare. Raccontare queste storie per quello che sono: storie di paura, di solitudine, di un mondo adulto che troppo spesso arriva tardi.
+Non ho risposte facili e diffido di chi le ha. Ma credo che la prima cosa da fare sia non semplificare. Raccontare queste storie per quello che sono: storie di paura, di solitudine, di un mondo adulto che troppo spesso arriva tardi.
 
 Il minimo che possiamo fare, per un ragazzo di sedici anni, è non trasformarlo in uno slogan.

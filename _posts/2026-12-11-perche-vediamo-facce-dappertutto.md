@@ -2,7 +2,7 @@
 title: "Perché vediamo facce dappertutto"
 date: 2026-12-11 18:00:00 +0100
 categoria: curiosita
-sommario: "Una presa elettrica che sorride, una nuvola con il naso, una casa che ci guarda. Il nostro cervello è un instancabile unitore di puntini: è il suo superpotere, e anche la sua trappola."
+sommario: "Una presa elettrica che sorride, una nuvola con il naso, una casa che ci guarda. Il nostro cervello è un instancabile unitore di puntini: è il suo superpotere e anche la sua trappola."
 autore: Teseo
 ---
 Guarda una presa elettrica. Due buchi e una fessura: occhi e bocca. Ti sembra sorpresa, forse un po' spaventata. Adesso guarda il frontale di un'automobile: i fari diventano occhi, la griglia un sorriso, a volte un ghigno cattivo. E poi le nuvole, le macchie di umidità sul soffitto, la schiuma del cappuccino, le finestre di una casa che sembra fissarti.
@@ -21,7 +21,7 @@ Perché? La spiegazione più convincente viene dall'evoluzione. Per i nostri ant
 
 Gli artisti lo sanno da secoli. Leonardo da Vinci, nei suoi appunti sulla pittura, consigliava ai giovani pittori di fermarsi a guardare i muri pieni di macchie: vi avrebbero scoperto paesaggi, battaglie, figure in movimento e volti strani, buoni spunti per l'immaginazione.
 
-Su un principio simile si basa il celebre test delle macchie d'inchiostro di Rorschach: davanti a una forma ambigua, ognuno ci vede qualcosa di diverso, e quello che vede racconta un po' di sé.
+Su un principio simile si basa il celebre test delle macchie d'inchiostro di Rorschach: davanti a una forma ambigua, ognuno ci vede qualcosa di diverso e quello che vede racconta un po' di sé.
 
 E a volte la pareidolia finisce sui giornali. Nel 1976 una sonda della NASA fotografò su Marte una collina che sembrava un enorme volto umano scolpito nella roccia. Per anni si parlò di civiltà marziane. Le foto successive, più nitide, mostrarono quello che era: una collina. La faccia l'avevamo messa noi.
 
