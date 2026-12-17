@@ -19,7 +19,7 @@ permalink: /articoli/:title/
 autore_default: Teseo
 
 # Email pubblica di contatto (es. redazione@ilconnettore.com). Vuota = non mostrata.
-email: ""
+email: "redazione@ilconnettore.com"
 
 # Nome e cognome del titolare del sito (serve per la pagina Privacy)
 titolare: "Leonardo Totaro"
