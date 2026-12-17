@@ -1,9 +1,13 @@
-{% capture link %}{{ page.url | absolute_url }}{% endcapture %}{% capture testo %}{{ page.title }} — {{ link }}{% endcapture %}
-<div class="share">
-  <span>Condividi:</span>
-  <a href="https://wa.me/?text={{ testo | url_encode }}" target="_blank" rel="noopener">WhatsApp</a>
-  <a href="https://t.me/share/url?url={{ link | url_encode }}&text={{ page.title | url_encode }}" target="_blank" rel="noopener">Telegram</a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ link | url_encode }}" target="_blank" rel="noopener">Facebook</a>
-  <a href="https://x.com/intent/post?url={{ link | url_encode }}&text={{ page.title | url_encode }}" target="_blank" rel="noopener">X</a>
-  <button type="button" class="copy-link" data-link="{{ link }}">Copia link</button>
+{% comment %}
+  Pulsanti "Condividi" in fondo all'articolo.
+  Solo link di condivisione standard: nessuno script esterno, nessun tracciamento.
+  (url_encode trasforma gli spazi in "+": li riportiamo a %20 perché WhatsApp e X li leggano bene)
+{% endcomment %}{% capture link %}{{ page.url | absolute_url }}{% endcapture %}{% assign u = link | url_encode %}{% assign t = page.title | url_encode | replace: "+", "%20" %}
+<div class="share" role="group" aria-label="Condividi l'articolo">
+  <span class="share-label">Condividi:</span>
+  <a class="share-btn share-wa" href="https://wa.me/?text={{ t }}%20{{ u }}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.1 7.6c.3 0 .5 0 .7.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.4.7 1 1.4 1.6 1.9.6.5 1.2.8 1.6 1 .2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.4 0 .3-.1 1-.6 1.4-.4.4-1.1.7-1.6.7-.6 0-1.6-.2-3.2-1.2-1.7-1-2.9-2.6-3.3-3.3-.4-.6-.9-1.5-.9-2.5s.5-1.6.8-1.9c.2-.2.5-.3.7-.3z" fill="currentColor"/></svg>WhatsApp</a>
+  <a class="share-btn share-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3.1z" fill="currentColor"/></svg>Facebook</a>
+  <a class="share-btn share-x" href="https://x.com/intent/tweet?text={{ t }}&amp;url={{ u }}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.3 5.7L17.8 3zm-1 16.2h1.7L7.3 4.7H5.5l11.3 14.5z" fill="currentColor"/></svg>X</a>
+  <button type="button" class="share-btn share-copy copy-link" data-link="{{ link }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span class="copy-text">Copia link</span></button>
+  <span class="sr-only" aria-live="polite" data-copy-status></span>
 </div>

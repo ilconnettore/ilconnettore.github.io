@@ -2,10 +2,39 @@
 (function () {
   // Copia link (pagina articolo)
   document.querySelectorAll(".copy-link").forEach(function (b) {
+    var testo = b.querySelector(".copy-text") || b;
+    var stato = b.parentNode.querySelector("[data-copy-status]");
+    var originale = testo.textContent, timer;
+    function fatto() {
+      testo.textContent = "Link copiato!";
+      b.classList.add("is-copied");
+      if (stato) stato.textContent = "Link copiato negli appunti";
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        testo.textContent = originale;
+        b.classList.remove("is-copied");
+        if (stato) stato.textContent = "";
+      }, 2500);
+    }
+    function vecchioMetodo() {
+      // per browser senza navigator.clipboard (o pagine non https)
+      var t = document.createElement("textarea");
+      t.value = b.dataset.link;
+      t.setAttribute("readonly", "");
+      t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t);
+      t.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(t);
+      if (ok) fatto(); else window.prompt("Copia il link:", b.dataset.link);
+    }
     b.addEventListener("click", function () {
-      var done = function () { b.textContent = "Link copiato ✓"; };
-      if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.link).then(done);
-      else { window.prompt("Copia il link:", b.dataset.link); }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(b.dataset.link).then(fatto, vecchioMetodo);
+      } else {
+        vecchioMetodo();
+      }
     });
   });
 
