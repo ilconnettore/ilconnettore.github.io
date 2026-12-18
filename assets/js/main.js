@@ -1,3 +1,40 @@
+// IL CONNETTORE — contatore dei puntini (GoatCounter: nessun cookie, nessuno script esterno)
+(function () {
+  var b = document.body, code = b.dataset.gc;
+  if (!code) return;
+  var base = "https://" + code + ".goatcounter.com";
+  var path = location.pathname;
+  var enc = encodeURIComponent;
+
+  // 1) Conta la visita, solo sul sito vero (non in anteprima) e non per i robot
+  if (location.hostname === b.dataset.gcHost && !navigator.webdriver) {
+    var ref = document.referrer;
+    if (ref && ref.indexOf(location.origin) === 0) ref = ""; // navigazione interna
+    new Image().src = base + "/count?p=" + enc(path) + "&t=" + enc(document.title) +
+      "&r=" + enc(ref) + "&rnd=" + Math.random().toString(36).slice(2);
+  }
+
+  // 2) Mostra i numeri ai lettori solo sopra la soglia
+  function numero(j) { return parseInt(String(j && j.count || "0").replace(/\D/g, ""), 10) || 0; }
+  function leggi(p, fatto) {
+    if (!window.fetch) return;
+    fetch(base + "/counter/" + p + ".json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { if (j) fatto(numero(j)); })
+      .catch(function () {});
+  }
+  function mostra(box, n, soglia) {
+    if (!box || n < soglia) return;
+    box.querySelector("[data-puntini-n],[data-letture-n]").textContent = n.toLocaleString("it-IT");
+    box.hidden = false;
+  }
+  var soglia = parseInt(b.dataset.soglia, 10) || 0;
+  var sogliaLetture = parseInt(b.dataset.sogliaLetture, 10) || 0;
+  leggi("TOTAL", function (n) { mostra(document.querySelector("[data-puntini]"), n, soglia); });
+  var letture = document.querySelector("[data-letture]");
+  if (letture) leggi(enc(path), function (n) { mostra(letture, n, sogliaLetture); });
+})();
+
 // IL CONNETTORE — filtri per categoria, "carica altri", copia link
 (function () {
   // Copia link (pagina articolo)

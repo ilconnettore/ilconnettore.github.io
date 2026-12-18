@@ -13,7 +13,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>
   {% endif %}
 </head>
-<body>
+<body{% if site.goatcounter and site.goatcounter != "" %} data-gc="{{ site.goatcounter }}" data-gc-host="{{ site.url | remove: "https://" | remove: "http://" }}" data-soglia="{{ site.soglia_puntini | default: 497 }}" data-soglia-letture="{{ site.soglia_letture | default: 100 }}"{% endif %}>
   {% include sfere-defs.html %}
   <div class="rainbow"></div>
   {% include header.html %}

@@ -140,3 +140,11 @@ main.wrap{padding-bottom:60px}
   .share-label{grid-column:1/-1;margin:0 0 2px}
   .share-btn{width:100%;min-height:52px;font-size:16px}
 }
+
+/* ---------- contatore dei puntini ---------- */
+.puntini{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;color:#f3f1ec}
+.puntini strong{font-family:var(--serif);font-weight:800;font-size:18px;letter-spacing:-.3px}
+.puntini-dots{display:inline-flex;gap:4px}
+.puntini-dots i{width:9px;height:9px;border-radius:50%;background:#fb923c}
+.puntini-dots i:nth-child(2){background:#2dd4bf}
+.puntini-dots i:nth-child(3){background:#a78bfa}

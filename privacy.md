@@ -16,7 +16,10 @@ Il titolare del trattamento è **{{ titolare }}**{% if site.email and site.email
 
 **Caratteri tipografici.** I caratteri del sito sono forniti da Bunny Fonts (BunnyWay d.o.o., Slovenia, UE), un servizio che non registra dati personali dei visitatori.
 
-**Pulsanti di condivisione.** I pulsanti "Condividi" sono semplici link: nessun dato viene inviato a WhatsApp, Telegram, Facebook o X finché non li clicchi.
+**Pulsanti di condivisione.** I pulsanti "Condividi" sono semplici link: nessun dato viene inviato a WhatsApp, Facebook o X finché non li clicchi.
+{% if site.goatcounter and site.goatcounter != "" %}
+**Statistiche delle visite.** Per sapere quante persone leggono il sito e quali articoli interessano di più usiamo **GoatCounter** (servizio gestito da Martin Tournoij, Irlanda, con server in Finlandia e Germania). GoatCounter **non usa cookie** e non salva nulla nel tuo browser, **non conserva il tuo indirizzo IP** e non crea profili: registra solo dati aggregati come la pagina visitata, il sito di provenienza, il tipo di browser e il Paese (ricavato dall'indirizzo IP, che non viene memorizzato). I dati non vengono condivisi con terzi. La base giuridica è il legittimo interesse del titolare a conoscere, in forma anonima, l'uso del sito. Maggiori informazioni: [privacy di GoatCounter](https://www.goatcounter.com/help/privacy).
+{% endif %}
 {% if site.newsletter_action and site.newsletter_action != "" %}
 **Newsletter.** Se ti iscrivi alla newsletter, il tuo indirizzo email viene usato solo per inviarti la newsletter. Puoi cancellarti in qualsiasi momento con il link presente in ogni email. La base giuridica è il tuo consenso.
 {% endif %}{% if site.adsense_client and site.adsense_client != "" %}

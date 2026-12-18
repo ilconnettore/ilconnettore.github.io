@@ -34,6 +34,12 @@ adsense_slot_articolo: ""   # id dello spazio negli articoli
 # Indirizzo del modulo d'iscrizione (es. da Buttondown o Brevo). Vuoto = box nascosto.
 newsletter_action: ""
 
+# --- Contatore dei puntini (statistiche GoatCounter, senza cookie) ---
+# Codice scelto su goatcounter.com (es. ilconnettore). Vuoto = contatore spento.
+goatcounter: "ilconnettore"
+soglia_puntini: 497   # il totale del sito si mostra ai lettori da qui in su
+soglia_letture: 100   # "letto N volte" sotto l'articolo da qui in su
+
 # --- Social (facoltativi, link completi) ---
 instagram: ""
 facebook: ""
