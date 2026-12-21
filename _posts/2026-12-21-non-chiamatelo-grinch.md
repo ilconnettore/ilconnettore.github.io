@@ -3,6 +3,9 @@ title: "Non chiamatelo Grinch"
 date: 2026-12-21 07:00:00 +0100
 categoria: filosofia
 sommario: "C'è chi a Natale fa il ragù, stira le tovaglie, si ricorda di tutti, e alla fine si sente fuori posto. Non odia le feste: le patisce. E sentirsi dare del Grinch fa male due volte. La storia di un bambino sotto il tavolo e di una luce piccola."
+image: /assets/img/articoli/non-chiamatelo-grinch.jpg
+alt: "Un bambino e la nonna seduti sul letto in una stanza buia guardano verso la porta aperta, oltre la quale brilla l'albero di Natale"
+didascalia: "Illustrazione generata con IA"
 autore: Teseo
 ---
 Tommaso ha sette anni ed è la vigilia di Natale. A casa della nonna siamo in diciotto: zii, cugini, un vicino che passava per gli auguri e poi è rimasto. La televisione è accesa e nessuno la guarda, i cugini più grandi si rincorrono intorno al divano, qualcuno ride fortissimo per una barzelletta che Tommaso non ha capito. In cucina le pentole borbottano da stamattina.
