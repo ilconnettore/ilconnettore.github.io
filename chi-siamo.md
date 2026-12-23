@@ -16,6 +16,7 @@ Mi è sembrato il nome giusto per un giornale che cerca fili. Il mondo di oggi a
 - **Curiosità**: le cose piccole e sorprendenti che raccontano qualcosa di grande.
 - **Filosofia**: domande e riflessioni per capire meglio il presente.
 - **Sport-ando**: lo sport come scuola di talento, di pazienza e di vita.
+- **Caro Teseo**: la posta. Lettere su un po' di tutto e risposte senza prediche.
 
 ## Come scriviamo
 

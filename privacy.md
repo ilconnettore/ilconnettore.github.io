@@ -25,7 +25,7 @@ Il titolare del trattamento è **{{ titolare }}**{% if site.email and site.email
 {% endif %}{% if site.adsense_client and site.adsense_client != "" %}
 **Pubblicità.** Il sito mostra annunci pubblicitari di Google AdSense (Google Ireland Ltd.). Google può usare cookie e dati di navigazione per mostrare annunci, anche personalizzati, solo dopo il tuo consenso espresso tramite il banner dei cookie. Dettagli nella [Cookie policy]({{ '/cookie/' | relative_url }}) e su [come Google utilizza i dati](https://policies.google.com/technologies/partner-sites?hl=it).
 {% endif %}{% if site.email and site.email != "" %}
-**Email che ci invii.** Se ci scrivi, useremo il tuo indirizzo e i dati che ci mandi solo per risponderti.
+**Email che ci invii.** Se ci scrivi, useremo il tuo indirizzo e i dati che ci mandi solo per risponderti. Se ci mandi una lettera per la rubrica "Caro Teseo", la pubblichiamo soltanto con il tuo permesso e senza il tuo vero nome. Puoi chiederci di toglierla in qualsiasi momento.
 {% endif %}
 ## Per quanto tempo
 I dati sono conservati solo per il tempo necessario agli scopi indicati sopra.
