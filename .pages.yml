@@ -44,6 +44,7 @@ content:
             - { value: curiosita, label: Curiosità }
             - { value: filosofia, label: Filosofia }
             - { value: sport-ando, label: Sport-ando }
+            - { value: caro-teseo, label: Caro Teseo }
       - name: date
         label: Data di pubblicazione
         type: date
